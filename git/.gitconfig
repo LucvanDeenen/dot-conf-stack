@@ -1,0 +1,10 @@
+[user] 
+    # TODO: Configure your user
+[push] 
+    autoSetupRemote = true 
+[pull] 
+    rebase = false 
+[init]
+    defaultbranch=main
+[remote "origin"] 
+    prune = true 

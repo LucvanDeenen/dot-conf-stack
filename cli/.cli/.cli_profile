@@ -1,0 +1,17 @@
+# Source all vars
+if [ -f "$HOME/.cli/vars.sh" ]; then
+  source ~/.cli/vars.sh
+fi
+
+# Source all readable *.sh files from ~/.cli
+num=0
+for file in "$HOME/.cli/alias"/*.sh; do
+  num=$((num + 1))
+  [ -r "$file" ] && source "$file"
+done
+
+# All functions
+for file in "$HOME/.cli/functions"/*.sh; do
+  num=$((num + 1))
+  [ -r "$file" ] && source "$file"
+done
